@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#FCEEED;
+    height: 200vh;
+}
+header{
+    a{
+        font-size: 20px;
+        font-weight:normal;
+    }
+    
+    ul{
+        font-weight: lighter;
+        font-size: 14px;
+       
+        a{
+             color: #48384C !important;
+        }
+       
+    }
+}
